@@ -156,7 +156,7 @@ export default function Projects({ onProjectClick }: ProjectsProps) {
   </button>
   {project.id === 3 && (
     <a
-      href="public/pdf/projet_3.pdf" // Remplacez par le chemin de votre vidéo
+      href="siteweb/public/pdf/projet_3.pdf" // Remplacez par le chemin de votre vidéo
       target="_blank"
       rel="noopener noreferrer"
       className="w-1/2 flex items-center justify-center gap-2 px-4 py-3 bg-gradient-to-r from-yellow-500 to-orange-500 text-white font-medium rounded-lg hover:shadow-lg transition-all duration-300"
